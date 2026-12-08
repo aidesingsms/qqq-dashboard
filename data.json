@@ -1,160 +1,160 @@
 {
-  "asof": 1796698286,
+  "asof": 1796774285,
   "indices": {
     "QQQ": {
-      "price": 644.16,
-      "chg": -10.25,
-      "chg_pct": -1.5663,
+      "price": 649.73,
+      "chg": 5.57,
+      "chg_pct": 0.8647,
       "components": [
-        {
-          "t": "NVDA",
-          "w": 9.0,
-          "price": 130.87,
-          "chg_pct": -5.72,
-          "impact": -0.515
-        },
-        {
-          "t": "TSLA",
-          "w": 2.7,
-          "price": 368.12,
-          "chg_pct": -10.3568,
-          "impact": -0.28
-        },
-        {
-          "t": "META",
-          "w": 3.3,
-          "price": 650.6,
-          "chg_pct": 3.9795,
-          "impact": 0.131
-        },
-        {
-          "t": "AVGO",
-          "w": 5.0,
-          "price": 310.22,
-          "chg_pct": -2.1943,
-          "impact": -0.11
-        },
         {
           "t": "MSFT",
           "w": 5.5,
-          "price": 458.57,
-          "chg_pct": 1.9044,
-          "impact": 0.105
+          "price": 476.88,
+          "chg_pct": 3.9928,
+          "impact": 0.22
         },
         {
           "t": "AAPL",
           "w": 7.5,
-          "price": 349.46,
-          "chg_pct": 1.038,
-          "impact": 0.078
-        },
-        {
-          "t": "GOOGL",
-          "w": 3.2,
-          "price": 287.75,
-          "chg_pct": 0.8269,
-          "impact": 0.026
+          "price": 354.05,
+          "chg_pct": 1.3135,
+          "impact": 0.099
         },
         {
           "t": "AMZN",
           "w": 4.9,
-          "price": 255.26,
-          "chg_pct": 0.2907,
-          "impact": 0.014
+          "price": 259.43,
+          "chg_pct": 1.6336,
+          "impact": 0.08
+        },
+        {
+          "t": "NVDA",
+          "w": 9.0,
+          "price": 129.86,
+          "chg_pct": -0.7718,
+          "impact": -0.069
+        },
+        {
+          "t": "META",
+          "w": 3.3,
+          "price": 660.62,
+          "chg_pct": 1.5401,
+          "impact": 0.051
+        },
+        {
+          "t": "GOOGL",
+          "w": 3.2,
+          "price": 284.55,
+          "chg_pct": -1.1121,
+          "impact": -0.036
+        },
+        {
+          "t": "AVGO",
+          "w": 5.0,
+          "price": 312.04,
+          "chg_pct": 0.5867,
+          "impact": 0.029
+        },
+        {
+          "t": "TSLA",
+          "w": 2.7,
+          "price": 364.7,
+          "chg_pct": -0.929,
+          "impact": -0.025
         }
       ],
       "bollinger": {
         "ready": true,
-        "sma": 648.467,
-        "upper": 682.678,
-        "lower": 614.257,
-        "bandwidth_pct": 10.551,
+        "sma": 648.106,
+        "upper": 682.103,
+        "lower": 614.11,
+        "bandwidth_pct": 10.491,
         "n": 20,
         "period": 20
       }
     },
     "SPY": {
-      "price": 721.14,
-      "chg": -6.94,
-      "chg_pct": -0.9532,
+      "price": 724.36,
+      "chg": 3.22,
+      "chg_pct": 0.4465,
       "components": [
-        {
-          "t": "NVDA",
-          "w": 8.0,
-          "price": 130.87,
-          "chg_pct": -5.72,
-          "impact": -0.458
-        },
-        {
-          "t": "TSLA",
-          "w": 1.7,
-          "price": 368.12,
-          "chg_pct": -10.3568,
-          "impact": -0.176
-        },
-        {
-          "t": "META",
-          "w": 2.9,
-          "price": 650.6,
-          "chg_pct": 3.9795,
-          "impact": 0.115
-        },
         {
           "t": "MSFT",
           "w": 5.5,
-          "price": 458.57,
-          "chg_pct": 1.9044,
-          "impact": 0.105
+          "price": 476.88,
+          "chg_pct": 3.9928,
+          "impact": 0.22
         },
         {
           "t": "AAPL",
           "w": 7.0,
-          "price": 349.46,
-          "chg_pct": 1.038,
-          "impact": 0.073
-        },
-        {
-          "t": "AVGO",
-          "w": 2.6,
-          "price": 310.22,
-          "chg_pct": -2.1943,
-          "impact": -0.057
-        },
-        {
-          "t": "GOOGL",
-          "w": 2.3,
-          "price": 287.75,
-          "chg_pct": 0.8269,
-          "impact": 0.019
-        },
-        {
-          "t": "JPM",
-          "w": 1.6,
-          "price": 314.78,
-          "chg_pct": -0.9659,
-          "impact": -0.015
-        },
-        {
-          "t": "GOOG",
-          "w": 1.8,
-          "price": 283.98,
-          "chg_pct": 0.7915,
-          "impact": 0.014
+          "price": 354.05,
+          "chg_pct": 1.3135,
+          "impact": 0.092
         },
         {
           "t": "AMZN",
           "w": 3.9,
-          "price": 255.26,
-          "chg_pct": 0.2907,
-          "impact": 0.011
+          "price": 259.43,
+          "chg_pct": 1.6336,
+          "impact": 0.064
+        },
+        {
+          "t": "NVDA",
+          "w": 8.0,
+          "price": 129.86,
+          "chg_pct": -0.7718,
+          "impact": -0.062
+        },
+        {
+          "t": "META",
+          "w": 2.9,
+          "price": 660.62,
+          "chg_pct": 1.5401,
+          "impact": 0.045
+        },
+        {
+          "t": "GOOGL",
+          "w": 2.3,
+          "price": 284.55,
+          "chg_pct": -1.1121,
+          "impact": -0.026
+        },
+        {
+          "t": "GOOG",
+          "w": 1.8,
+          "price": 280.06,
+          "chg_pct": -1.3804,
+          "impact": -0.025
+        },
+        {
+          "t": "JPM",
+          "w": 1.6,
+          "price": 311.53,
+          "chg_pct": -1.0325,
+          "impact": -0.017
+        },
+        {
+          "t": "TSLA",
+          "w": 1.7,
+          "price": 364.7,
+          "chg_pct": -0.929,
+          "impact": -0.016
+        },
+        {
+          "t": "AVGO",
+          "w": 2.6,
+          "price": 312.04,
+          "chg_pct": 0.5867,
+          "impact": 0.015
         }
       ],
       "bollinger": {
         "ready": true,
-        "sma": 723.09,
-        "upper": 750.203,
-        "lower": 695.977,
-        "bandwidth_pct": 7.499,
+        "sma": 722.686,
+        "upper": 749.469,
+        "lower": 695.903,
+        "bandwidth_pct": 7.412,
         "n": 20,
         "period": 20
       }
