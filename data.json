@@ -1,5 +1,5 @@
 {
-  "asof": 1797888827,
+  "asof": 1797907984,
   "indices": {
     "QQQ": {
       "price": 677.99,
@@ -65,10 +65,10 @@
       ],
       "bollinger": {
         "ready": true,
-        "sma": 654.889,
-        "upper": 686.946,
-        "lower": 622.831,
-        "bandwidth_pct": 9.79,
+        "sma": 655.88,
+        "upper": 689.472,
+        "lower": 622.289,
+        "bandwidth_pct": 10.243,
         "n": 20,
         "period": 20
       }
@@ -151,10 +151,10 @@
       ],
       "bollinger": {
         "ready": true,
-        "sma": 719.08,
-        "upper": 749.606,
-        "lower": 688.554,
-        "bandwidth_pct": 8.49,
+        "sma": 719.008,
+        "upper": 749.41,
+        "lower": 688.606,
+        "bandwidth_pct": 8.457,
         "n": 20,
         "period": 20
       }
