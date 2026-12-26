@@ -10,10 +10,16 @@ BB_PERIOD = 20      # periodos para SMA/stdev del Bollinger Bandwidth
 MAX_HISTORY = 100    # tope de puntos guardados por símbolo (evita crecer sin control)
 
 # pesos aproximados por índice (%) -- ajustar trimestralmente
+# Reconstitución anual del Nasdaq-100 (vigente desde el 21 dic 2026):
+# entran ANT, GM, HLT, KMB y MDLN; salen ALNY, CRWV, DXCM, MCHP y ODFL.
+# Esta lista solo sigue los componentes de mayor peso, así que de los
+# entrantes solo ANT alcanza el corte (~2,6% en QQQ); GM, HLT, KMB y MDLN
+# quedan muy por debajo y no se añaden. Ningún saliente estaba en la lista.
 INDEX_HOLDINGS = {
     "QQQ": {
         "NVDA": 9.0, "AAPL": 7.5, "MSFT": 5.5, "AVGO": 5.0,
         "AMZN": 4.9, "META": 3.3, "GOOGL": 3.2, "TSLA": 2.7,
+        "ANT": 2.6,
     },
     "SPY": {
         "NVDA": 8.0, "AAPL": 7.0, "MSFT": 5.5, "AMZN": 3.9,
