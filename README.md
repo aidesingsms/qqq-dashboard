@@ -34,3 +34,7 @@ Prioridad por campo: lo que escribas en la página > `signals.json` > `data.json
 `data.json` solo trae precio y variación del día (Finnhub, sin volumen ni intradía), así que VWAP, EMAs, GEX, Agresor y Q Delta no se pueden calcular desde ahí. `flow/gex_flow.py` los calcula y los escribe en `signals.json` (con `--git-push` los sube al repo); la página lo lee cada 60 s. Cualquier otro proceso (por ejemplo tu VPS con IBKR) también puede escribirlo con la misma estructura.
 
 Tolerancias y umbrales editables en `CFG` dentro de `scoring.js`. No es una recomendación financiera.
+
+## Componentes (actualizado 26 dic 2026)
+
+Reconstitución anual del Nasdaq-100 vigente desde el 21 dic 2026: entran ANT, GM, HLT, KMB y MDLN; salen ALNY, CRWV, DXCM, MCHP y ODFL. Como el dashboard solo sigue los componentes de mayor peso (`INDEX_HOLDINGS` en `fetch_quotes.py`), de los entrantes solo se añadió ANT (~2,6% en QQQ); los demás quedan muy por debajo del corte y ningún saliente estaba en la lista.
